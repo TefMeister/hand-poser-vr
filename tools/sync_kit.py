@@ -15,7 +15,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
 KIT = os.path.join(REPO, "kit")
 BESIDE = os.path.dirname(REPO)
-HELPERS = ["grip-zones-vr", "holster-zones-vr", "weapon-poser-vr", "animation-timing-vr", "hand-freeze-vr"]   # Hand Freeze joined 2026-11-25
+HELPERS = ["grip-zones-vr", "holster-zones-vr", "weapon-poser-vr", "animation-timing-vr", "hand-freeze-vr", "enhanced-vr-presence"]   # Hand Freeze joined 2026-11-25; Enhanced VR Presence 2026-12-09 (its VR face, RE8-113)
 OLD_PLACES = ["app", "shared"]   # where the apps kept their own copies before the kit
 
 
