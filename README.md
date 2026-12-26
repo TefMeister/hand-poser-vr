@@ -172,6 +172,23 @@ av_test.py` checks it with a
 - RE Engine games only, through REFramework. The window itself knows nothing about the game and could talk to another
   engine's script with the same two files.
 
+## Virus scanners may flag this download
+
+We asked about 74 virus scanners about this download (version v0.11, asked 2026-12-26). Most find nothing, and neither does Windows' own scanner. These flag it as possibly not safe:
+
+- `HandPoser-v0.11.zip`: Kingsoft: malware.kb.c.841; Malwarebytes: MachineLearning/Anomalous.100%
+
+Every label above is a general one, a guess from the file's shape, not the name of one particular known virus. Small, new programs without a paid maker's certificate get such labels, and so do tools that reach into a running game. We do not pay for a certificate, so this will likely stay.
+
+What you can do:
+
+- Read the source in this repository; the download is built from it.
+- Ask the scanners yourself: look the file's fingerprint (SHA-256) up at virustotal.com.
+- A newer version is a new file and can get other answers than the ones above.
+- If your own virus scanner stops it, do not switch the scanner off for us. Open an issue here instead.
+
+Fingerprint of `HandPoser-v0.11.zip`: `839a5b2428b80cd1492caa41365ff0ede0e1f041fbfc4318561b0da02383040b`
+
 ## Credits
 
 - **alphaZomega** — [EMV Engine](https://github.com/alphazolam/EMV-Engine), whose poser (freeze joints, pose by local
